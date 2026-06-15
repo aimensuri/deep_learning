@@ -1,0 +1,9 @@
+torch
+numpy
+music21
+gradio
+pretty_midi
+mido
+gradio>=5.0.0
+pyfluidsynth
+soundfile
